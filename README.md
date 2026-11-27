@@ -43,6 +43,7 @@ Depois é só invocar (ex.: `/loop-run`, `/orquestrar`, `/ponytail`, `/codebase-
 | **finish-branch** | Finaliza uma branch com segurança: typecheck + testes, detecta worktree, e oferece 4 opções (merge local, PR, manter, descartar). Ao encerrar o trabalho de uma branch. |
 | **pt-br-grammar-review** | Revisor de gramática, ortografia e estilo em **português brasileiro** (Acordo de 1990 + voz de marca configurável). Ao escrever/revisar/polir qualquer texto público em pt-BR. |
 | **awesome-design** | Índice de **fontes curadas de design** (design systems, inspiração, paletas, fontes, ícones) pra consultar antes de projetar ou redesenhar uma tela/landing/componente. |
+| **ouvir-audio** | Transcreve **localmente** (whisper.cpp) áudios e vídeos baixados, geralmente do WhatsApp, e apaga o áudio depois. Gravação de tela vira quadros para o Claude olhar. Nada sai da máquina. |
 
 ## Filosofia (em 3 frases)
 
