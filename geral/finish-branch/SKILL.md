@@ -1,3 +1,8 @@
+---
+name: finish-branch
+description: Finaliza uma branch com segurança quando a implementação terminou e os testes passam — verifica tipos e testes, detecta worktree e oferece 4 caminhos (merge local, PR, manter, descartar). Use ao encerrar o trabalho de uma branch, ou quando o usuário disser "finaliza a branch", "terminei", "pode integrar".
+---
+
 # Skill: finish-branch
 
 Finaliza uma branch de desenvolvimento com segurança.
